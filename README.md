@@ -2,7 +2,7 @@
 
 Inteligência artificial aplicada ao trabalho real — sem complicação e sem teoria distante da prática.
 
-Projeto de conteúdo e formação de **Alberto Senna (Beto da Web)**, jornalista e criador digital em Senador Canedo (GO), para quem quer usar IA no dia a dia: produzir conteúdo, criar sites e blogs, atender clientes e ganhar produtividade.
+Projeto de conteúdo e formação de **Alberto Senna (Beto da Web)**, jornalista, profissional multimídia e criador digital, atendendo online o Brasil e o mundo, para quem quer usar IA no dia a dia: produzir conteúdo, criar sites e blogs, atender clientes e ganhar produtividade.
 
 ## 🎓 Formação em preparação
 
